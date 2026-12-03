@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+*.log
+server/uploads/*
+!server/uploads/.gitkeep
+server/data/.local-store.json
+server/data/.image-cache.json

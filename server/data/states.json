@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Rajasthan",
+    "slug": "rajasthan",
+    "hindiNames": ["राजस्थान", "rajasthan", "rajputana"],
+    "tagline": "Land of Forts, Palaces & Golden Dunes",
+    "region": "North-West India",
+    "capital": "Jaipur",
+    "bestTimeToVisit": "October to March",
+    "languages": ["Hindi", "Rajasthani", "English"],
+    "description": "Rajasthan showcases royal forts, desert landscapes, vibrant bazaars, and folk heritage across Jaipur, Udaipur, Jodhpur, Jaisalmer, and Pushkar.",
+    "highlights": ["Hill Forts & Palaces", "Thar Desert Dunes", "Lakes of Udaipur", "Traditional Crafts & Cuisine"],
+    "wikiTitle": "Rajasthan",
+    "coordinates": { "lat": 26.9124, "lng": 75.7873 },
+    "budgetBandsPerPersonPerDayINR": {
+      "budget": 1800,
+      "mid": 4200,
+      "luxury": 9500
+    },
+    "budgetShareSplit": {
+      "stay": 0.45,
+      "food": 0.25,
+      "transport": 0.2,
+      "activities": 0.1
+    },
+    "budgetNote": "Indicative per-person/day estimate only; actual costs vary by season and booking."
+  },
+  {
+    "name": "Kerala",
+    "slug": "kerala",
+    "hindiNames": ["केरल", "kerala", "gods own country"],
+    "tagline": "Backwaters, Misty Tea Hills & Spice Coasts",
+    "region": "South India",
+    "capital": "Thiruvananthapuram",
+    "bestTimeToVisit": "September to March",
+    "languages": ["Malayalam", "English", "Hindi"],
+    "description": "Kerala blends tranquil backwaters in Alleppey, historic port heritage in Kochi, misty tea estates in Munnar and Wayanad, and palm-lined Kovalam beaches.",
+    "highlights": ["Alleppey Backwaters", "Munnar Tea Plantations", "Fort Kochi Heritage", "Ayurveda & Spice Trails"],
+    "wikiTitle": "Kerala",
+    "coordinates": { "lat": 10.8505, "lng": 76.2711 },
+    "budgetBandsPerPersonPerDayINR": {
+      "budget": 2000,
+      "mid": 4600,
+      "luxury": 10500
+    },
+    "budgetShareSplit": {
+      "stay": 0.45,
+      "food": 0.22,
+      "transport": 0.23,
+      "activities": 0.1
+    },
+    "budgetNote": "Indicative per-person/day estimate only; houseboat and hill-station rates vary seasonally."
+  },
+  {
+    "name": "Goa",
+    "slug": "goa",
+    "hindiNames": ["गोवा", "goa"],
+    "tagline": "Sunlit Beaches, Indo-Portuguese Heritage & Spice Farms",
+    "region": "West Coast India",
+    "capital": "Panaji",
+    "bestTimeToVisit": "November to February",
+    "languages": ["Konkani", "Marathi", "Hindi", "English"],
+    "description": "India's smallest state offers lively northern beaches, serene southern coves, Latin Quarter lanes in Panaji, UNESCO churches, and coastal cuisine.",
+    "highlights": ["North & South Goa Beaches", "Old Goa UNESCO Churches", "Fontainhas Quarter", "Dudhsagar Falls"],
+    "wikiTitle": "Goa",
+    "coordinates": { "lat": 15.2993, "lng": 74.124 },
+    "budgetBandsPerPersonPerDayINR": {
+      "budget": 2100,
+      "mid": 4800,
+      "luxury": 11000
+    },
+    "budgetShareSplit": {
+      "stay": 0.46,
+      "food": 0.24,
+      "transport": 0.2,
+      "activities": 0.1
+    },
+    "budgetNote": "Indicative per-person/day estimate only; peak December-January tariffs are higher."
+  },
+  {
+    "name": "Himachal Pradesh",
+    "slug": "himachal-pradesh",
+    "hindiNames": ["हिमाचल", "हिमाचल प्रदेश", "himachal", "himachal pradesh"],
+    "tagline": "Himalayan Valleys, Pine Ridges & Mountain Passes",
+    "region": "North India",
+    "capital": "Shimla",
+    "bestTimeToVisit": "March to June & October to February",
+    "languages": ["Hindi", "Pahari", "English"],
+    "description": "Himachal Pradesh spans colonial hill ridges in Shimla, adventure valleys in Manali, Tibetan heritage in Dharamshala, and riverside trails in Kasol.",
+    "highlights": ["Himalayan Treks & Passes", "Shimla Heritage Walk", "Dharamshala Monasteries", "Parvati Valley"],
+    "wikiTitle": "Himachal Pradesh",
+    "coordinates": { "lat": 31.1048, "lng": 77.1734 },
+    "budgetBandsPerPersonPerDayINR": {
+      "budget": 1700,
+      "mid": 3900,
+      "luxury": 8800
+    },
+    "budgetShareSplit": {
+      "stay": 0.42,
+      "food": 0.23,
+      "transport": 0.25,
+      "activities": 0.1
+    },
+    "budgetNote": "Indicative per-person/day estimate only; mountain taxi and snow-season costs vary."
+  }
+]

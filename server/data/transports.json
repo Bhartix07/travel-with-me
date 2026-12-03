@@ -1,0 +1,333 @@
+[
+  {
+    "citySlug": "jaipur",
+    "stateSlug": "rajasthan",
+    "slug": "jaipur-transport",
+    "cityName": "Jaipur",
+    "overview": "Jaipur is connected by Jaipur International Airport (JAI), Jaipur Junction railway station, JCTSL buses, Jaipur Metro, and local auto-rickshaws.",
+    "nearestAirport": "Jaipur International Airport (Sanganer, ~12 km from city centre)",
+    "nearestRailway": "Jaipur Junction (JP)",
+    "localModes": [
+      { "mode": "Jaipur Metro", "notes": "Connects Mansarovar to Badi Chaupar (Old City).", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Auto-rickshaw / E-rickshaw", "notes": "Widely available in Pink City markets; agree fare or use app cabs.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "JCTSL City Bus", "notes": "AC and non-AC buses cover Amber Fort and major corridors.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Pushkar", "approxDistanceKm": 145, "approxDurationText": "2.5–3.5 hrs by road", "modes": ["Bus", "Train via Ajmer", "Cab"], "fareEstimate": null, "fareVerified": false },
+      { "toCity": "Jodhpur", "approxDistanceKm": 335, "approxDurationText": "5.5–6.5 hrs by road / ~5 hrs train", "modes": ["Train", "RSRTC Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "udaipur",
+    "stateSlug": "rajasthan",
+    "slug": "udaipur-transport",
+    "cityName": "Udaipur",
+    "overview": "Udaipur is served by Maharana Pratap Airport (UDR) at Dabok and Udaipur City railway station. Old-city streets are compact and auto/walk friendly.",
+    "nearestAirport": "Maharana Pratap Airport, Dabok (~22 km)",
+    "nearestRailway": "Udaipur City (UDZ)",
+    "localModes": [
+      { "mode": "Auto-rickshaw", "notes": "Best for narrow Old City lanes near Lake Pichola.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "App Cab / Taxi", "notes": "Good for Sajjangarh or airport transfers.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Jodhpur", "approxDistanceKm": 250, "approxDurationText": "4.5–5.5 hrs by road", "modes": ["Bus", "Cab"], "fareEstimate": null, "fareVerified": false },
+      { "toCity": "Jaipur", "approxDistanceKm": 395, "approxDurationText": "6.5–7.5 hrs by road / overnight train", "modes": ["Train", "Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "jodhpur",
+    "stateSlug": "rajasthan",
+    "slug": "jodhpur-transport",
+    "cityName": "Jodhpur",
+    "overview": "Jodhpur has a domestic airport (JDH) and major rail junction connecting Delhi, Jaipur, and Jaisalmer.",
+    "nearestAirport": "Jodhpur Airport (~5 km)",
+    "nearestRailway": "Jodhpur Junction (JU)",
+    "localModes": [
+      { "mode": "Auto-rickshaw", "notes": "Primary transport around Clock Tower and Mehrangarh.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Taxi / Cab", "notes": "Useful for Mandore Gardens and Umaid Bhawan.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Jaisalmer", "approxDistanceKm": 285, "approxDurationText": "4.5–5.5 hrs by road / ~5 hrs train", "modes": ["Train", "Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "jaisalmer",
+    "stateSlug": "rajasthan",
+    "slug": "jaisalmer-transport",
+    "cityName": "Jaisalmer",
+    "overview": "Jaisalmer is connected by rail from Jodhpur/Jaipur/Delhi and seasonal flights at Jaisalmer Airport.",
+    "nearestAirport": "Jaisalmer Airport (~15 km, seasonal flights)",
+    "nearestRailway": "Jaisalmer Railway Station (JSM)",
+    "localModes": [
+      { "mode": "Auto-rickshaw", "notes": "Used within town and to Gadisar Lake.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Private Jeep / Cab", "notes": "Required for Sam Sand Dunes (~40 km) and Kuldhara.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Jodhpur", "approxDistanceKm": 285, "approxDurationText": "4.5–5.5 hrs by road", "modes": ["Train", "Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "pushkar",
+    "stateSlug": "rajasthan",
+    "slug": "pushkar-transport",
+    "cityName": "Pushkar",
+    "overview": "Pushkar is ~15 km from Ajmer Junction across the Nag Pahar hill road; the town core is best explored on foot.",
+    "nearestAirport": "Kishangarh Airport (~40 km) / Jaipur (~150 km)",
+    "nearestRailway": "Ajmer Junction (AII, ~15 km)",
+    "localModes": [
+      { "mode": "Shared Bus / Auto from Ajmer", "notes": "Frequent buses and autos connect Ajmer station to Pushkar.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Walking", "notes": "Ghats and market lanes are compact and pedestrian-friendly.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Jaipur", "approxDistanceKm": 145, "approxDurationText": "2.5–3.5 hrs by road", "modes": ["Bus", "Train via Ajmer", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "kochi",
+    "stateSlug": "kerala",
+    "slug": "kochi-transport",
+    "cityName": "Kochi",
+    "overview": "Kochi features Kochi Metro, Water Metro ferries, KSRTC buses, Ernakulam rail junctions, and Cochin International Airport (COK).",
+    "nearestAirport": "Cochin International Airport, Nedumbassery (~30–40 km)",
+    "nearestRailway": "Ernakulam Junction (ERS) / Ernakulam Town (ERN)",
+    "localModes": [
+      { "mode": "Kochi Metro & Water Metro", "notes": "Modern metro and electric ferry links across islands.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "State Boat Ferry", "notes": "Links Ernakulam jetty to Fort Kochi and Vypeen.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Auto-rickshaw", "notes": "Metred autos in city areas; confirm before boarding.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Munnar", "approxDistanceKm": 130, "approxDurationText": "4–4.5 hrs by road", "modes": ["KSRTC Bus", "Cab"], "fareEstimate": null, "fareVerified": false },
+      { "toCity": "Alleppey", "approxDistanceKm": 55, "approxDurationText": "1.5–2 hrs by road or train", "modes": ["Train", "KSRTC Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "munnar",
+    "stateSlug": "kerala",
+    "slug": "munnar-transport",
+    "cityName": "Munnar",
+    "overview": "Munnar is a hill town without rail or airport; travellers arrive by road from Kochi, Aluva, or Coimbatore via scenic ghat highways.",
+    "nearestAirport": "Cochin International Airport (~110 km)",
+    "nearestRailway": "Aluva (AWY, ~110 km) / Ernakulam (~130 km)",
+    "localModes": [
+      { "mode": "Local Sightseeing Cab / Jeep", "notes": "Required for Top Station, Mattupetty, and tea valley loops.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "KSRTC Hill Bus", "notes": "Connects Munnar bus stand with Kochi and nearby towns.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Kochi", "approxDistanceKm": 130, "approxDurationText": "4–4.5 hrs by hill road", "modes": ["KSRTC Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "alleppey",
+    "stateSlug": "kerala",
+    "slug": "alleppey-transport",
+    "cityName": "Alleppey",
+    "overview": "Alleppey has a coastal railway line, NH-66 bus connectivity, and state water-transport boats across Kuttanad canals.",
+    "nearestAirport": "Cochin International Airport (~85 km)",
+    "nearestRailway": "Alappuzha Railway Station (ALLP)",
+    "localModes": [
+      { "mode": "SWTD Public Boat", "notes": "State water transport boats serve local island villages.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Auto-rickshaw", "notes": "Connects station, finishing point jetty, and Marari.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Kochi", "approxDistanceKm": 55, "approxDurationText": "1.5–2 hrs", "modes": ["Train", "Bus", "Cab"], "fareEstimate": null, "fareVerified": false },
+      { "toCity": "Kovalam", "approxDistanceKm": 160, "approxDurationText": "4–4.5 hrs via Trivandrum", "modes": ["Train to TVC + Cab", "Bus"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "wayanad",
+    "stateSlug": "kerala",
+    "slug": "wayanad-transport",
+    "cityName": "Wayanad",
+    "overview": "Wayanad is reached via the Thamarassery ghat road from Kozhikode (Calicut) or from Mysuru through forest corridors.",
+    "nearestAirport": "Kozhikode (CCJ, ~95 km) / Kannur (~95 km)",
+    "nearestRailway": "Kozhikode Railway Station (CLT, ~85 km)",
+    "localModes": [
+      { "mode": "KSRTC Bus", "notes": "Connects Kalpetta, Sulthan Bathery, and Mananthavady.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Local Cab / Jeep", "notes": "Recommended for waterfalls, dams, and forest viewpoints.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Kochi", "approxDistanceKm": 265, "approxDurationText": "6.5–7.5 hrs via Kozhikode", "modes": ["Bus", "Train to CLT + Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "kovalam",
+    "stateSlug": "kerala",
+    "slug": "kovalam-transport",
+    "cityName": "Kovalam",
+    "overview": "Located just south of Thiruvananthapuram, Kovalam is easily reached from Trivandrum International Airport and Central station.",
+    "nearestAirport": "Trivandrum International Airport (TRV, ~15 km)",
+    "nearestRailway": "Thiruvananthapuram Central (TVC, ~16 km)",
+    "localModes": [
+      { "mode": "Auto-rickshaw / Taxi", "notes": "Quick transfers from Trivandrum city and Vizhinjam.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "KSRTC City Bus", "notes": "Runs between East Fort (TVC) and Kovalam.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Alleppey", "approxDistanceKm": 160, "approxDurationText": "4–4.5 hrs", "modes": ["Train from TVC", "Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "panaji",
+    "stateSlug": "goa",
+    "slug": "panaji-transport",
+    "cityName": "Panaji",
+    "overview": "Panaji is central Goa's transit hub with Kadamba bus stand, Mandovi ferry crossings, and connections to both Goa airports.",
+    "nearestAirport": "Dabolim Airport (GOI, ~28 km) / Mopa Manohar Airport (GOX, ~35 km)",
+    "nearestRailway": "Karmali (KRMI, ~12 km) / Thivim (THVM, ~22 km)",
+    "localModes": [
+      { "mode": "Kadamba Shuttle Bus", "notes": "Connects Panaji with Margao, Mapusa, and airports.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "GoaMiles App Cab / Pilot Bike Taxi", "notes": "Official state-backed taxi app and local motorcycle pilots.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "North Goa", "approxDistanceKm": 16, "approxDurationText": "30–45 mins", "modes": ["Bus", "Scooter Rental", "Cab"], "fareEstimate": null, "fareVerified": false },
+      { "toCity": "South Goa", "approxDistanceKm": 65, "approxDurationText": "1.5–2 hrs", "modes": ["Bus via Margao", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "north-goa",
+    "stateSlug": "goa",
+    "slug": "north-goa-transport",
+    "cityName": "North Goa",
+    "overview": "Well-linked from Mopa (GOX) airport and Thivim station; self-drive rentals and buses connect Mapusa, Calangute, and Anjuna.",
+    "nearestAirport": "Manohar International Airport Mopa (GOX, ~28 km) / Dabolim (~40 km)",
+    "nearestRailway": "Thivim Railway Station (THVM, ~18 km)",
+    "localModes": [
+      { "mode": "Self-Drive Scooter / Car", "notes": "Popular option; check RC, insurance, and helmet compliance.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Local Bus via Mapusa", "notes": "Daytime buses link Mapusa hub to beaches.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Panaji", "approxDistanceKm": 16, "approxDurationText": "30–45 mins", "modes": ["Bus", "Cab", "Scooter"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "south-goa",
+    "stateSlug": "goa",
+    "slug": "south-goa-transport",
+    "cityName": "South Goa",
+    "overview": "Served by Madgaon (Margao) Junction and Dabolim Airport; distances between southern beaches are wider than in North Goa.",
+    "nearestAirport": "Dabolim Airport (GOI, ~25–60 km depending on beach)",
+    "nearestRailway": "Madgaon Junction (MAO)",
+    "localModes": [
+      { "mode": "Taxi / GoaMiles Cab", "notes": "Convenient for airport transfers and beach hopping.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Kadamba Bus via Margao", "notes": "Runs from Margao KTC bus stand to Colva and Canacona/Palolem.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Panaji", "approxDistanceKm": 65, "approxDurationText": "1.5–2 hrs", "modes": ["Bus", "Train to Karmali", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "shimla",
+    "stateSlug": "himachal-pradesh",
+    "slug": "shimla-transport",
+    "cityName": "Shimla",
+    "overview": "Shimla connects via the heritage Kalka–Shimla narrow-gauge railway, NH-5 highway from Chandigarh, and Jubbarhatti Airport.",
+    "nearestAirport": "Shimla Airport Jubbarhatti (~22 km) / Chandigarh (~115 km)",
+    "nearestRailway": "Shimla Railway Station (SML, narrow gauge from Kalka)",
+    "localModes": [
+      { "mode": "HRTC Local Bus / Shared Cab", "notes": "Connects Cart Road, ISBT Tutikandi, and Kufri.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Walking & HPTDC Lift", "notes": "Mall Road and The Ridge are pedestrian-only zones.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Manali", "approxDistanceKm": 245, "approxDurationText": "7–8 hrs by mountain highway", "modes": ["HRTC Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "manali",
+    "stateSlug": "himachal-pradesh",
+    "slug": "manali-transport",
+    "cityName": "Manali",
+    "overview": "Manali is reached by overnight Volvo/HRTC buses from Delhi or Chandigarh, or flights into Kullu–Manali Airport at Bhuntar.",
+    "nearestAirport": "Kullu–Manali Airport, Bhuntar (KUU, ~50 km)",
+    "nearestRailway": "Joginder Nagar (~145 km) / Chandigarh (~290 km)",
+    "localModes": [
+      { "mode": "Local Auto / Union Taxi", "notes": "Used for Old Manali, Solang Valley, and Atal Tunnel trips.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "HRTC Electric / Hill Bus", "notes": "Seasonal local routes to Solang and Kullu.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Kasol", "approxDistanceKm": 75, "approxDurationText": "2.5–3 hrs via Bhuntar", "modes": ["Bus via Bhuntar", "Cab"], "fareEstimate": null, "fareVerified": false },
+      { "toCity": "Shimla", "approxDistanceKm": 245, "approxDurationText": "7–8 hrs", "modes": ["HRTC Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "dharamshala",
+    "stateSlug": "himachal-pradesh",
+    "slug": "dharamshala-transport",
+    "cityName": "Dharamshala",
+    "overview": "Dharamshala connects via Gaggal (Kangra) Airport, Pathankot broad-gauge railhead, and the Dharamshala–McLeod Ganj Skyway ropeway.",
+    "nearestAirport": "Kangra Airport, Gaggal (DHM, ~15 km)",
+    "nearestRailway": "Pathankot Cantt (PTKC, ~85 km)",
+    "localModes": [
+      { "mode": "Dharamshala Skyway Ropeway", "notes": "Quick aerial link between lower Dharamshala and McLeod Ganj.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Shared Cab / Auto", "notes": "Links McLeod Ganj, Bhagsu, and Dharamkot.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Manali", "approxDistanceKm": 235, "approxDurationText": "7–8 hrs via Mandi", "modes": ["HRTC Bus", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  },
+  {
+    "citySlug": "kasol",
+    "stateSlug": "himachal-pradesh",
+    "slug": "kasol-transport",
+    "cityName": "Kasol",
+    "overview": "Kasol lies off the Chandigarh–Manali highway via Bhuntar; buses run frequently between Bhuntar, Kasol, and Barshaini.",
+    "nearestAirport": "Kullu–Manali Airport, Bhuntar (KUU, ~30 km)",
+    "nearestRailway": "Chandigarh (~275 km) / Joginder Nagar (~125 km)",
+    "localModes": [
+      { "mode": "HRTC / Local Parvati Bus", "notes": "Connects Bhuntar, Kasol, Manikaran, and Barshaini.", "fareMin": null, "fareMax": null, "fareVerified": false },
+      { "mode": "Local Cab", "notes": "Available at Kasol market for Bhuntar or Tosh transfers.", "fareMin": null, "fareMax": null, "fareVerified": false }
+    ],
+    "intercityRoutes": [
+      { "toCity": "Manali", "approxDistanceKm": 75, "approxDurationText": "2.5–3 hrs via Bhuntar", "modes": ["Bus via Bhuntar", "Cab"], "fareEstimate": null, "fareVerified": false }
+    ],
+    "lastVerified": null,
+    "sourceLinks": [],
+    "disclaimer": "Indicative estimate – confirm locally before travelling."
+  }
+]
