@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
+import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { dbState } from './config/db.js';
@@ -16,7 +17,12 @@ import adminRoutes from './routes/adminRoutes.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 
-app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
+app.use(
+  helmet({
+    crossOriginResourcePolicy: { policy: 'cross-origin' },
+    contentSecurityPolicy: false,
+  })
+);
 
 const allowedOrigins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173')
   .split(',')
@@ -24,14 +30,19 @@ const allowedOrigins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173')
   .filter(Boolean);
 
 app.use(
-  cors({
-    origin(origin, cb) {
-      if (!origin || allowedOrigins.includes(origin)) {
-        return cb(null, true);
-      }
-      return cb(new Error('CORS policy blocked origin'));
-    },
-    credentials: true,
+  cors((req, cb) => {
+    const origin = req.header('Origin');
+    const host = req.header('Host');
+    const renderUrl = (process.env.RENDER_EXTERNAL_URL || '').replace(/\/$/, '');
+    const isSameHost =
+      process.env.SERVE_CLIENT === 'true' &&
+      host &&
+      (origin === `https://${host}` || origin === `http://${host}` || (renderUrl && origin === renderUrl));
+
+    if (!origin || allowedOrigins.includes(origin) || isSameHost) {
+      return cb(null, { origin: true, credentials: true });
+    }
+    return cb(new Error('CORS policy blocked origin'));
   })
 );
 
@@ -54,6 +65,17 @@ app.use('/api/planner', plannerRoutes);
 app.use('/api/chat', chatRoutes);
 app.use('/api/contact', contactRoutes);
 app.use('/api/admin', adminRoutes);
+
+const clientDistDir = path.resolve(__dirname, '../client/dist');
+if (process.env.SERVE_CLIENT === 'true' && fs.existsSync(path.join(clientDistDir, 'index.html'))) {
+  app.use(express.static(clientDistDir));
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api') || req.path.startsWith('/uploads')) {
+      return next();
+    }
+    return res.sendFile(path.join(clientDistDir, 'index.html'));
+  });
+}
 
 app.use(notFound);
 app.use(errorHandler);

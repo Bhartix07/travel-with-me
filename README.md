@@ -63,12 +63,15 @@ cd client && npm run build       # outputs client/dist
 cd server && npm test            # no-database smoke test (health, validation, auth guards)
 ```
 
-## Deployment (free tier)
-**Database:** MongoDB Atlas M0 → run `npm run seed` once locally against the Atlas URI.
+## Deployment (easiest 1-click free tier)
+**Option 1 – One-Click Unified Deploy on Render (Easiest, 1 URL):**
+Click or open: `https://render.com/deploy?repo=https://github.com/Bhartix07/travel-with-me`
+Render reads `render.yaml`, builds `client/` + `server/`, and serves the full app at a single URL (`SERVE_CLIENT=true`, zero required env vars). You can optionally add `MONGODB_URI` and `GEMINI_API_KEY` later in the Render **Environment** tab.
 
-**Backend – Render:** New → Blueprint (uses `render.yaml`) or Web Service with root `server`, build `npm install`, start `npm start`. Set `MONGODB_URI`, `JWT_SECRET`, `GEMINI_API_KEY`, and `CLIENT_ORIGIN` = your frontend URL (comma-separate multiple). Free instances sleep after inactivity, so the first request can take ~30–60 s. Uploaded images use local disk, which is wiped on redeploy: prefer pasting stable image URLs in production.
-
-**Frontend – Vercel or Cloudflare Pages:** root `client`, build `npm run build`, output `dist`. Set `VITE_API_URL` to the Render URL (no trailing slash). SPA fallback is configured (`vercel.json`, `public/_redirects`).
+**Option 2 – Separate Backend (Render) + Frontend (Vercel / Cloudflare Pages):**
+- **Database:** MongoDB Atlas M0 → run `npm run seed` once locally against the Atlas URI.
+- **Backend – Render:** Web Service with root `server`, build `npm install`, start `npm start`. Set `MONGODB_URI`, `JWT_SECRET`, `GEMINI_API_KEY`, and `CLIENT_ORIGIN` = your frontend URL (comma-separate multiple).
+- **Frontend – Vercel or Cloudflare Pages:** root `client`, build `npm run build`, output `dist`. Set `VITE_API_URL` to the Render URL (no trailing slash). SPA fallback is configured (`vercel.json`, `public/_redirects`).
 
 ## Security checklist
 Passwords hashed (bcrypt, cost 12) · JWT auth · role-based admin routes (`protect` + `adminOnly`) · role cannot be set at registration · Zod validation on bodies · Helmet · CORS allow-list · rate limits (global, auth, **AI 10/min**, contact) · API keys only on the server · centralised error handler · upload type/size limits.
