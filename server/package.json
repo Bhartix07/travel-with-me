@@ -1,7 +1,7 @@
 {
   "name": "bharat-yatra-server",
   "version": "1.0.0",
-  "description": "Backend API for Bharat Yatra AI – Your Smart India Travel Companion",
+  "description": "Backend API for Travel With Me – Your Smart India Travel Companion",
   "main": "server.js",
   "type": "module",
   "scripts": {

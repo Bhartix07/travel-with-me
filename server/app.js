@@ -24,7 +24,7 @@ app.use(
   })
 );
 
-const allowedOrigins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173')
+const allowedOrigins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173,http://127.0.0.1:5173')
   .split(',')
   .map((o) => o.trim())
   .filter(Boolean);
@@ -53,7 +53,7 @@ app.use('/uploads', express.static(path.resolve(__dirname, 'uploads')));
 app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
-    service: 'bharat-yatra-api',
+    service: 'travel-with-me-api',
     dbMode: dbState.mode,
     llmConfigured: Boolean(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY),
   });

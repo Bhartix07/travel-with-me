@@ -33,15 +33,15 @@ export default function MainLayout() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50">
+    <div className="min-h-screen flex flex-col bg-[#f7f5ef]">
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2.5 font-extrabold text-xl text-slate-900">
             <span className="w-9 h-9 rounded-xl bg-gradient-to-br from-saffron-500 to-indiaGreen-600 text-white flex items-center justify-center text-sm font-bold shadow-sm">
-              BY
+              TW
             </span>
             <span>
-              Bharat Yatra <span className="text-saffron-600">AI</span>
+              Travel With <span className="text-saffron-600">Me</span>
             </span>
           </Link>
 
@@ -185,10 +185,10 @@ export default function MainLayout() {
         <Outlet />
       </main>
 
-      <footer className="bg-slate-900 text-slate-300 mt-16">
+      <footer className="bg-[#17343a] text-slate-300 mt-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 grid md:grid-cols-3 gap-8 text-sm">
           <div>
-            <p className="font-bold text-white text-base">Bharat Yatra AI</p>
+            <p className="font-bold text-white text-base">Travel With Me</p>
             <p className="mt-2 text-slate-400">
               Database-grounded Indian tourism companion featuring honest, unfabricated fares,
               open-source maps, weather insights, and bilingual English/Hindi AI guidance.

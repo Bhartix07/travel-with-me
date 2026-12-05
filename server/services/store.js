@@ -42,9 +42,9 @@ function buildInitialLocalData() {
       ...item,
     }));
 
-  const adminEmail = (process.env.ADMIN_EMAIL || 'admin@bharatyatra.ai').toLowerCase();
+  const adminEmail = (process.env.ADMIN_EMAIL || 'admin@travelwithme.ai').toLowerCase();
   const adminPassword = process.env.ADMIN_PASSWORD || 'Admin@12345';
-  const adminName = process.env.ADMIN_NAME || 'Bharat Yatra Admin';
+  const adminName = process.env.ADMIN_NAME || 'Travel With Me Admin';
 
   return {
     states: withMeta(readSeedJson('states.json')),

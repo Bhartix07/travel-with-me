@@ -30,7 +30,7 @@ export default function RegisterPage() {
       <div className="bg-white rounded-3xl border border-slate-200 p-7 shadow-sm space-y-5">
         <div>
           <h1 className="text-2xl font-extrabold text-slate-900">Create Account</h1>
-          <p className="text-sm text-slate-600 mt-1">Join Bharat Yatra AI to save places and trip plans.</p>
+          <p className="text-sm text-slate-600 mt-1">Join Travel With Me to save places and trip plans.</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">

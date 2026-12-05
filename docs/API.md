@@ -1,4 +1,4 @@
-# Bharat Yatra AI – REST API Reference
+# Travel With Me – REST API Reference
 
 Base URL: `/api`
 

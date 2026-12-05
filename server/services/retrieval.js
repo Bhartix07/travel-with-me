@@ -296,7 +296,7 @@ export async function generateGroundedChatReply(message, language = 'auto') {
   const context = await retrieveTravelContext(message);
 
   const systemPrompt = [
-    'You are Bharat Yatra AI, a grounded Indian tourism assistant.',
+    'You are Travel With Me, a grounded Indian tourism assistant.',
     'STRICT GROUNDING RULES:',
     '1. Answer primarily using the provided DATABASE_CONTEXT JSON.',
     '2. NEVER invent exact ticket prices, auto/bus/taxi fares, or exact opening hours. Whenever fareVerified is false or fare values are null, clearly state that fares are unverified ("Not verified") and say "Indicative estimate – confirm locally before travelling."',

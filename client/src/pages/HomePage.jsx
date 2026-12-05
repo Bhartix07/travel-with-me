@@ -29,7 +29,7 @@ export default function HomePage() {
 
   return (
     <div>
-      <section className="relative bg-gradient-to-br from-orange-50 via-amber-50 to-emerald-50 border-b border-orange-100">
+      <section className="relative bg-[#efe9dc] border-b border-[#d7cdb8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-orange-200 text-xs font-semibold text-saffron-700 shadow-sm">
@@ -37,7 +37,7 @@ export default function HomePage() {
             </span>
             <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
               Explore Incredible India with{' '}
-              <span className="text-saffron-600">Bharat Yatra AI</span>
+              <span className="text-saffron-600">Travel With Me</span>
             </h1>
             <p className="mt-4 text-lg text-slate-600 leading-relaxed">
               Discover curated states, cities, 78+ heritage & natural attractions, regional dishes,

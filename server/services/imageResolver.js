@@ -30,7 +30,7 @@ function saveCache() {
   }
 }
 
-export function buildFallbackSvg(title = 'Bharat Yatra', subtitle = 'Incredible India') {
+export function buildFallbackSvg(title = 'Travel With Me', subtitle = 'Incredible India') {
   const safeTitle = String(title).replace(/[<>&"']/g, '').slice(0, 32);
   const safeSub = String(subtitle).replace(/[<>&"']/g, '').slice(0, 36);
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
@@ -47,7 +47,7 @@ export function buildFallbackSvg(title = 'Bharat Yatra', subtitle = 'Incredible 
     <path d="M0 430 Q260 350 520 420 T800 390 L800 500 L0 500 Z" fill="#ea580c" opacity="0.2"/>
     <text x="48" y="235" font-family="system-ui,Segoe UI,sans-serif" font-size="38" font-weight="700" fill="#7c2d12">${safeTitle}</text>
     <text x="48" y="278" font-family="system-ui,Segoe UI,sans-serif" font-size="20" font-weight="500" fill="#14532d">${safeSub}</text>
-    <text x="48" y="460" font-family="system-ui,Segoe UI,sans-serif" font-size="14" fill="#475569">Bharat Yatra AI · Fallback Artwork</text>
+    <text x="48" y="460" font-family="system-ui,Segoe UI,sans-serif" font-size="14" fill="#475569">Travel With Me · Fallback Artwork</text>
   </svg>`;
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
@@ -65,7 +65,7 @@ async function fetchWikipediaSummaryImage(wikiTitle) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 2500);
     const resp = await fetch(url, {
-      headers: { 'User-Agent': 'BharatYatraAI/1.0 (college-project)' },
+      headers: { 'User-Agent': 'TravelWithMe/1.0 (college-project)' },
       signal: controller.signal,
     });
     clearTimeout(timer);
@@ -85,7 +85,7 @@ async function fetchWikipediaSummaryImage(wikiTitle) {
 }
 
 export async function resolveImage(record, fallbackSubtitle = 'Explore India', { skipNetwork = false } = {}) {
-  if (!record) return buildFallbackSvg('Bharat Yatra', fallbackSubtitle);
+  if (!record) return buildFallbackSvg('Travel With Me', fallbackSubtitle);
   if (record.imageOverride && record.imageOverride.trim()) {
     return record.imageOverride.trim();
   }
@@ -97,7 +97,7 @@ export async function resolveImage(record, fallbackSubtitle = 'Explore India', {
     const wikiImg = await fetchWikipediaSummaryImage(record.wikiTitle);
     if (wikiImg) return wikiImg;
   }
-  return buildFallbackSvg(record.name || 'Bharat Yatra', fallbackSubtitle);
+  return buildFallbackSvg(record.name || 'Travel With Me', fallbackSubtitle);
 }
 
 export async function attachImages(records, subtitleKey = 'tagline') {

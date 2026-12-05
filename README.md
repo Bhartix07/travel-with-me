@@ -1,4 +1,4 @@
-# Bharat Yatra AI – Your Smart India Travel Companion
+# Travel With Me – Your Smart India Travel Companion
 
 A full-stack MERN tourism platform (college major project). Users explore states, cities, attractions, food, local transport and maps, get day-wise itineraries, and chat with a **database-grounded AI assistant** (Gemini; OpenAI-ready) in English or Hindi.
 

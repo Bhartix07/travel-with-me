@@ -7,7 +7,7 @@ test('GET /api/health returns ok status', async () => {
   const res = await request(app).get('/api/health');
   assert.equal(res.status, 200);
   assert.equal(res.body.status, 'ok');
-  assert.equal(res.body.service, 'bharat-yatra-api');
+  assert.equal(res.body.service, 'travel-with-me-api');
 });
 
 test('POST /api/auth/register rejects invalid body via Zod validation', async () => {
