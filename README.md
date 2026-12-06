@@ -68,6 +68,8 @@ cd server && npm test            # no-database smoke test (health, validation, a
 Click or open: `https://render.com/deploy?repo=https://github.com/Bhartix07/travel-with-me`
 Render reads `render.yaml`, builds `client/` + `server/`, and serves the full app at a single URL (`SERVE_CLIENT=true`, zero required env vars). You can optionally add `MONGODB_URI` and `GEMINI_API_KEY` later in the Render **Environment** tab.
 
+For an existing Render Web Service, set **Root Directory** to `.` (repository root), **Build Command** to `npm ci --prefix client && npm run build --prefix client && npm ci --prefix server`, and **Start Command** to `npm start --prefix server`. Set `SERVE_CLIENT=true`; the frontend and API will then share one origin, with the React app at `/` and API routes under `/api`. A service rooted at `server/` cannot build or serve the sibling `client/` directory.
+
 **Option 2 – Separate Backend (Render) + Frontend (Vercel / Cloudflare Pages):**
 - **Database:** MongoDB Atlas M0 → run `npm run seed` once locally against the Atlas URI.
 - **Backend – Render:** Web Service with root `server`, build `npm install`, start `npm start`. Set `MONGODB_URI`, `JWT_SECRET`, `GEMINI_API_KEY`, and `CLIENT_ORIGIN` = your frontend URL (comma-separate multiple).
